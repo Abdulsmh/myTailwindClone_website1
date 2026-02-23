@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Include Font Awesome v6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Tailwind Task 2</title>
+</head>
+
+<body class="font-sans bg-white font-[poppins]">
+    <div class="sticky top-0 z-50 bg-blue-50 p-4 flex justify-between items-center shadow-md">
+        <div class="">
+            <img src="webtech/imgi_1_logo.svg" alt="logo" class="flex items-center space-x-4 lg:space-x-8">
+        </div>
+        <div class="hidden lg:flex space-x-4 items-center">
+            <div class="relative group">
+                <button
+                    class="text-black font-semibold cursor-pointer hover:bg-blue-200 hover:text-blue-900 transition-colors flex items-center py-1 px-3 rounded-full">
+                    Home
+                    <i class="fas fa-chevron-down ml-1 text-xs group-hover:rotate-180 transition-transform"></i>
+                </button>
+                <div
+                    class="absolute flex justify-between gap-10 left-0 mt-10  bg-blue-50 rounded-lg shadow-lg invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-10 border border-gray-100">
+                    <div class="py-2 border-y border-gray-800">
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                    </div>
+                    <div class="py-2 border-y border-gray-800">
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                    </div>
+                    <div class="py-2 border-y border-gray-800">
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                    </div>
+                    <div class="py-2 border-y border-gray-800">
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                        <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-400">IT Company
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+            <button
+                class="text-black font-semibold cursor-pointer hover:bg-blue-200 hover:text-blue-900 py-1 px-3 rounded-full">
+                About Us
+            </button>
+            <button
+                class="text-black font-semibold cursor-pointer hover:bg-blue-200 hover:text-blue-900 py-1 px-3 rounded-full">
+                Services
+            </button>
+            <button
+                class="text-black font-semibold cursor-pointer hover:bg-blue-200 hover:text-blue-900 py-1 px-3 rounded-full">
+                Gallery
+            </button>
+            <button
+                class="text-black font-semibold cursor-pointer hover:bg-blue-200 hover:text-blue-900 py-1 px-3 rounded-full">
+                Blog
+            </button>
+            <button
+                class="text-black font-semibold cursor-pointer hover:bg-blue-200 hover:text-blue-900 py-1 px-3 rounded-full">
+                Contact Us
+            </button>
+        </div>
+        <div>
+            <button class="hidden lg:block text-white bg-blue-700 py-3 px-8 rounded-full font-semibold hover:bg-black">
+                Call Us:+258 6232 3258
+            </button>
+            <!-- Mobile menu button - visible only on small screens -->
+            <button class="lg:hidden text-gray-600 mr-2 ml-4">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Hero Page -->
+
+    <div
+        class="flex justify-center flex-col bg-[url('webtech/imgi_9_hero_18_line.png')] bg-center bg-cover bg-blue-50 no-repeat h-screen pt-5 md:pt-32">
+        <h1 class="text-4xl md:text-7xl text-center pt-10 px-5"> It sounds like you're reffering to <span
+                class="text-blue-500">webteck's</span> realm</h1>
+        <p class="text-xl text-center my-5 md:mx-50 mx-auto">Unleash the full potential of your online presence with
+            webteck. we
+            are
+            passionate team of web design and
+            development specialists dedicated to building stunning, user friendly websites that only look amazing but
+            also drive measureable result.</p>
+        <button
+            class="px-5 py-2 bg-blue-500 text-white place-items-center w-50 text-xl font-[poppins] mb-auto md:mt-10 mx-auto my-auto rounded-full">
+            Connect
+        </button>
+    </div>
+
+    <!-- Images under the hero -->
+    <div
+        class="bg-[url('webtech/imgi_52_blog_bg_11.jpg')] bg-blue-50 bg-cover bg-center overflow-hidden relative md:h-[100vh] h-screen mb-5">
+        <img src="webtech/imgi_8_hero_18_3.jpg"
+            class="absolute inset-0 w-[90%] md:w-[98%] my-auto  mx-auto md:h-[90%] h-[85%] object-cover opacity-100 hover:opacity-0 transition-opacity duration-1000 rounded-lg" />
+        <img src="webtech/imgi_3_hero_18_1.jpg"
+            class="absolute inset-0 w-[90%] md:w-[98%] my-auto  mx-auto md:h-[90%] h-[85%] object-cover opacity-0 hover:opacity-100 transition-opacity duration-1000 rounded-lg" />
+        <img src="webtech/imgi_7_hero_18_2.jpg"
+            class="absolute inset-0 w-[90%] md:w-[98%] my-auto  mx-auto md:h-[90%] h-[85%] object-cover opacity-100 hover:opacity-0 transition-opacity duration-1000 rounded-lg" />
+    </div>
+
+    <!-- boxes with the overlay -->
+
+    <div class="flex justify-center mb-10 md:mt-50 my-20">
+        <h2 class="md:text-4xl text-center text-2xl">RELIABLE PARTNER OF KEY INDUSTRY FIGURES</h2>
+    </div>
+    <div class="grid grid-flow-col overflow-x-scroll gap-8 mb-10 mx-8 group">
+
+        <div
+            class="shadow-lg shadow-blue-50 bg-gray-100 w-80 h-20 flex justify-center rounded-xl transition-transform duration-300 group-hover:translate-x-2">
+            <img src="webtech/imgi_12_brand_8_3.svg" class="w-auto  h-auto object-cover my-auto">
+
+        </div>
+        <div
+            class="shadow-lg shadow-blue-50 bg-gray-100 w-80 h-20 flex justify-center rounded-xl transition-transform duration-300 group-hover:translate-x-2">
+            <img src="webtech/imgi_10_brand_8_1.svg" class="w-auto  h-auto object-cover my-auto">
+
+        </div>
+        <div
+            class="shadow-lg shadow-blue-50 bg-gray-100 w-80 h-20 flex justify-center rounded-xl transition-transform duration-300 group-hover:translate-x-2">
+            <img src="webtech/imgi_11_brand_8_2.svg" class="w-auto  h-auto object-cover my-auto">
+
+        </div>
+        <div
+            class="shadow-lg shadow-blue-50 bg-gray-100 w-80 h-20 flex justify-center rounded-xl transition-transform duration-300 group-hover:translate-x-2">
+            <img src="webtech/imgi_13_brand_8_4.svg" class="w-auto  h-auto object-cover my-auto">
+
+        </div>
+        <div
+            class="shadow-lg shadow-blue-50 bg-gray-100 w-80 h-20 flex justify-center rounded-xl transition-transform duration-300 group-hover:translate-x-2">
+            <img src="webtech/imgi_14_brand_8_5.svg" class="w-auto  h-auto object-cover my-auto">
+
+        </div>
+    </div>
+
+    <!-- About Us -->
+    <div class="grid grid-cols-1 md:grid-cols-2 md:h-[80vh] h-auto gap-8 mx-2 my-20 p-5 rounded-xl">
+        <div class="">
+            <p class="text-blue-700 font-semibold mb-4">ABOUT OUR WEBTECK</p>
+            <h1 class="text-4xl font-bold my-6">Webteck Innovators shaping digital futures with passion and
+                precision
+            </h1>
+            <p class="text-gray-400 font-semibold my-10">Welcome to Webteck, where innovation meets excellence. At
+                Webteck, we're passionate about leveraging
+                cutting-edge technology to empower businesses and individuals alike. Established with a vision to
+                revolutionize the digital landscape.</p>
+            <div class="flex justify-between bg-gray-200 rounded-lg md:h-[15vh] h-auto py-5 px-3 md:py-7 md:px-7">
+                <div class="flex justify-center gap-2 ">
+                    <p class="text-blue-700 font-bold text-4xl">30k+</p>
+                    <p class="text-[17px] font-semibold ">HAPPILY<br> ACTIVE CLIENT'S</p>
+                </div>
+                <div class="flex justify-center gap-2">
+                    <p class="text-blue-700 font-bold text-4xl">25</p>
+                    <p class="text-[15px] font-semibold ">Years of experience in<br> startup building</p>
+                </div>
+            </div>
+            <button class="bg-blue-700 text-white rounded-full mt-10 py-3 px-6 hover:bg-black cursor-pointer">
+                Contact Us
+            </button>
+        </div>
+        <div class="">
+            <img src="webtech/imgi_15_about_16_1.jpg" alt="customer-youtube"
+                class=" w-full h-full object-cover rounded-xl">
+
+        </div>
+    </div>
+
+
+    <!-- Solutions Page -->
+    <div
+        class="grid grid-cols-1 grid-flow-row md:grid-cols-5 md:grid-flow-col bg-gray-200 rounded-lg h-auto md:h-[80vh] mb-3 mx-1  md:mb-10 md:mx-8 md:gap-20 shadow-lg shadow-gray-200">
+        <div class="md:col-span-2">
+            <img src="webtech/imgi_16_download-9-1.png" alt="android view"
+                class="w-full h-[80vh] px-5 md:pl-5 md:pt-20 translate-y-[-50px]">
+        </div>
+        <div class="md:col-span-3 md:py-20 py-10">
+            <p class="text-blue-700 text-[20px] font-semibold mb-2 ml-2">Solutions</p>
+            <h1 class="text-[45px] font-bold m-2">We are equipped with the finest<br> solutions tailored for
+                this
+                circumstance
+            </h1>
+            <p class="text-gray-400 font-semibold m-2">Effective services will positively influence your business.
+                Please provide insight into your needs and objectives, enabling us to tailor our assistance to suit you
+                best.</p>
+
+            <div class="flex justify-center gap-7 md:gap-15 mt-7">
+                <button class="hover:bg-blue-700 text-white rounded-full py-4 px-10 bg-black cursor-pointer">
+                    <img src="webtech/imgi_17_play-store-btn.png" alt="play store" class="w-auto h-auto">
+                </button>
+                <button class="hover:bg-blue-700 text-white rounded-full py-4 px-10 bg-black cursor-pointer">
+                    <img src="webtech/imgi_18_apple-btn.png" alt="play store" class="w-auto h-auto">
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Gallery -->
+
+    <div class="h-[100vh] mx-4 mt-15">
+        <p class="text-blue-700 text-lg sm:text-xl font-semibold mb-2">Webtech Expert</p>
+        <h1 class="text-3xl sm:text-5xl font-bold my-4">Our Experienced Tech Expert</h1>
+        <!-- Font Awesome for social icons -->
+        <script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+
+        <!-- Gallery Container -->
+        <div
+            class="grid grid-flow-col auto-cols-[80%] sm:auto-cols-[300px] gap-6 sm:gap-10 my-10 overflow-x-auto overflow-y-hidden snap-x snap-mandatory scroll-smooth">
+
+            <!-- Card -->
+            <div
+                class="bg-white rounded-xl shadow-lg shadow-gray-200 snap-start hover:scale-105 transition-transform duration-300 group p-0">
+                <div class="relative">
+                    <img src="webtech/imgi_19_team_6_1.jpg" alt="Michael Lee"
+                        class="w-full h-auto object-cover rounded-t-lg transition-opacity duration-300 group-hover:opacity-60">
+                    <div
+                        class="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <a href="#" class="text-white bg-blue-600 p-2 rounded-full hover:bg-blue-800">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-white bg-blue-400 p-2 rounded-full hover:bg-blue-600">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white bg-blue-700 p-2 rounded-full hover:bg-blue-900">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-white bg-pink-500 p-2 rounded-full hover:bg-pink-700">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-gray-200 p-4 rounded-lg h-auto">
+                    <h2 class="text-xl font-semibold text-center">Michael Lee</h2>
+                    <p class="text-base text-center text-gray-600">Instructor</p>
+                </div>
+            </div>
+
+            <!-- Card -->
+            <div
+                class="bg-white rounded-xl shadow-lg shadow-gray-200 snap-start hover:scale-105 transition-transform duration-300 group p-0">
+                <div class="relative">
+                    <img src="webtech/imgi_20_team_6_2.jpg" alt="Michael Lee"
+                        class="w-full h-auto object-cover rounded-t-lg transition-opacity duration-300 group-hover:opacity-60">
+                    <div
+                        class="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <a href="#" class="text-white bg-blue-600 p-2 rounded-full hover:bg-blue-800">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-white bg-blue-400 p-2 rounded-full hover:bg-blue-600">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white bg-blue-700 p-2 rounded-full hover:bg-blue-900">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-white bg-pink-500 p-2 rounded-full hover:bg-pink-700">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-gray-200 p-4 rounded-lg h-auto">
+                    <h2 class="text-xl font-semibold text-center">Ryan Martinez</h2>
+                    <p class="text-base text-center text-gray-600">Senior Instructor</p>
+                </div>
+            </div>
+
+            <!-- Card -->
+            <div
+                class="bg-white rounded-xl shadow-lg shadow-gray-200 snap-start hover:scale-105 transition-transform duration-300 group p-0">
+                <div class="relative">
+                    <img src="webtech/imgi_21_team_6_3.jpg" alt="Michael Lee"
+                        class="w-full h-auto object-cover rounded-t-lg transition-opacity duration-300 group-hover:opacity-60">
+                    <div
+                        class="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <a href="#" class="text-white bg-blue-600 p-2 rounded-full hover:bg-blue-800">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-white bg-blue-400 p-2 rounded-full hover:bg-blue-600">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white bg-blue-700 p-2 rounded-full hover:bg-blue-900">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-white bg-pink-500 p-2 rounded-full hover:bg-pink-700">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-gray-200 p-4 rounded-lg h-auto">
+                    <h2 class="text-xl font-semibold text-center">Jessice Garcia</h2>
+                    <p class="text-base text-center text-gray-600">SEO Expert</p>
+                </div>
+            </div>
+
+            <!-- Card -->
+            <div
+                class="bg-white rounded-xl shadow-lg shadow-gray-200 snap-start hover:scale-105 transition-transform duration-300 group p-0">
+                <div class="relative">
+                    <img src="webtech/imgi_22_team_6_4.jpg" alt="Michael Lee"
+                        class="w-full h-auto object-cover rounded-t-lg transition-opacity duration-300 group-hover:opacity-60">
+                    <div
+                        class="absolute inset-0 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <a href="#" class="text-white bg-blue-600 p-2 rounded-full hover:bg-blue-800">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-white bg-blue-400 p-2 rounded-full hover:bg-blue-600">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-white bg-blue-700 p-2 rounded-full hover:bg-blue-900">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-white bg-pink-500 p-2 rounded-full hover:bg-pink-700">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="bg-gray-200 p-4 rounded-lg h-auto">
+                    <h2 class="text-xl font-semibold text-center">Jason Brown</h2>
+                    <p class="text-base text-center text-gray-600">Instructor</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- Our Services -->
+
+    <div
+        class="h-screen mx-4 mt-10 bg-[url('webtech/imgi_52_blog_bg_11.jpg')  bg-cover bg-center ]rounded-lg bg-blue-600 p-5 md:p-10">
+        <p class="text-white text-lg sm:text-xl  mb-2 text-center">OUR SERVICES</p>
+        <h1 class="text-white text-3xl sm:text-5xl font-bold my-4 text-center">We Provide Exceptional Services</h1>
+        <div class="grid grid-flow-row gap-8 mt-15 md:mt-25">
+
+            <!-- all cards container -->
+            <div
+                class="grid grid-flow-col md:grid-cols-4 auto-cols-[90%] mx-5 md:gap-6 gap-10 my-10 overflow-x-auto overflow-y-hidden snap-x snap-mandatory scroll-smooth">
+
+                <!-- main card -->
+                <div class="card group bg-white bg-opacity-80 rounded-lg p-6 relative md:overflow-hidden
+                transition-colors duration-500">
+                    <div class="reveal-bg absolute inset-0 bg-black scale-y-0 origin-bottom
+                    transition-transform duration-500 ease-out group-hover:scale-y-100"></div>
+
+                    <div class="relative z-10">
+                        <img src="webtech/imgi_26_service_8_4.svg" alt="web development"
+                            class="icon w-12 h-12 mb-4 mx-auto transition-transform duration-700">
+                        <h2
+                            class="text-xl font-semibold mb-4 text-center group-hover:text-white transition-colors duration-500">
+                            Responsive Design</h2>
+                        <p class="text-gray-700 text-center group-hover:text-white transition-colors duration-500">We
+                            Guarantee your website adapts flawlessly to all devices.</p>
+                        <a href="#"
+                            class="text-blue-600 font-semibold mt-4 inline-block pl-20 group-hover:text-white transition-colors duration-500">
+                            Read Details <i class="fa fa-arrow-right text-center"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div
+                    class="card group bg-white bg-opacity-80 rounded-lg p-6 relative overflow-hidden transition-colors duration-500">
+                    <div
+                        class="reveal-bg absolute inset-0 bg-black scale-y-0 origin-bottom transition-transform duration-500 ease-out group-hover:scale-y-100">
+                    </div>
+                    <div class="relative z-10">
+                        <img src="webtech/imgi_23_service_8_1.svg" alt=""
+                            class="icon w-12 h-12 mb-4 mx-auto transition-transform duration-700">
+                        <h2
+                            class="text-xl font-semibold mb-4 text-center group-hover:text-white transition-colors duration-500">
+                            Custom Web-Design</h2>
+                        <p class="text-gray-700 text-center group-hover:text-white transition-colors duration-500">
+                            Our Skilled designers create visually stunning and user-centric</p>
+                        <a href="#"
+                            class="text-blue-600 font-semibold mt-4 inline-block pl-20 group-hover:text-white transition-colors duration-500">Read
+                            Details <i class="fa fa-arrow-right text-center"></i></a>
+                    </div>
+                </div>
+
+                <div
+                    class="card group bg-white bg-opacity-80 rounded-lg p-6 relative overflow-hidden transition-colors duration-500">
+                    <div
+                        class="reveal-bg absolute inset-0 bg-black scale-y-0 origin-bottom transition-transform duration-500 ease-out group-hover:scale-y-100">
+                    </div>
+                    <div class="relative z-10">
+                        <img src="webtech/imgi_24_service_8_2.svg" alt=""
+                            class="icon w-12 h-12 mb-4 mx-auto transition-transform duration-700">
+                        <h2
+                            class="text-xl font-semibold mb-4 text-center group-hover:text-white transition-colors duration-500">
+                            E-Commerce Development</h2>
+                        <p class="text-gray-700 text-center group-hover:text-white transition-colors duration-500">
+                            We empower business to establish thriving online stores.</p>
+                        <a href="#"
+                            class="text-blue-600 font-semibold mt-4 inline-block pl-20 group-hover:text-white transition-colors duration-500">Read
+                            Details <i class="fa fa-arrow-right text-center"></i></a>
+                    </div>
+                </div>
+
+                <div
+                    class="card group bg-white bg-opacity-80 rounded-lg p-6 relative overflow-hidden transition-colors duration-500">
+                    <div
+                        class="reveal-bg absolute inset-0 bg-black scale-y-0 origin-bottom transition-transform duration-500 ease-out group-hover:scale-y-100">
+                    </div>
+                    <div class="relative z-10">
+                        <img src="webtech/imgi_25_service_8_3.svg" alt=""
+                            class="icon w-12 h-12 mb-4 mx-auto transition-transform duration-700">
+                        <h2
+                            class="text-xl font-semibold mb-4 text-center group-hover:text-white transition-colors duration-500">
+                            Content Management System</h2>
+                        <p class="text-gray-700 text-center group-hover:text-white transition-colors duration-500">
+                            We integrate user-friendly CMS platforms like Wordpress, allowing.</p>
+                        <a href="#"
+                            class="text-blue-600 font-semibold mt-4 inline-block pl-20 group-hover:text-white transition-colors duration-500">Read
+                            Details <i class="fa fa-arrow-right text-center"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Feature Section -->
+
+
+    <div class="h-[90vh] mt-20 md:mt-40">
+        <p class="text-blue-500 text-lg sm:text-xl  mb-2 text-center">OUR FEATURE</p>
+        <h1 class="text-slate-800 text-2xl sm:text-5xl font-bold my-4 text-center">Explore The Defining Attributes
+        </h1>
+        <div class="grid grid-col-1 md:grid-cols-2 mt-15">
+            <div class=" relative inline-block mb-10 md:mb-0">
+
+                <!-- Base image (size stays as-is) -->
+                <img src="webtech/imgi_27_feature-img-12-1.png" alt="" class="">
+
+                <!-- Overlay image (size fully controllable) -->
+                <img src="webtech/imgi_28_feature-img-12-2.png"
+                    class="absolute bottom-15 left-0 animate-[bounce_5s_ease-in-out_infinite]">
+            </div>
+
+            <div class="">
+                <div class="justify-center items-right col-span-3 mx-8 mb-8 md:mb-0">
+
+                    <h2 class="text-4xl text-slate-800 font-bold mb-5">Comprehensive Analytics Integration</h2>
+                    <p class="text-gray-600 py-3 mb-4 text-[17px]">We seamlessly integrate industry-leading
+                        analytics
+                        tools like Google Analytics to track website traffic, user behavior, and conversions.We
+                        seamlessly integrate industry-leading analytics tools like Google Analytics to track website
+                        traffic.</p>
+                    <button
+                        class="px-8 py-3 m-2 cursor-pointer bg-blue-700 text-white rounded-full shadow-lg shadow-blue-200 hover:bg-black transition-colors text-sm md:text-base">
+                        View Details
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Feature 2 -->
+
+
+    <div class="h-auto md:h-[40vh] mt-40 md:mt-30">
+        <div class="grid grid-col-1 md:grid-cols-2 mt-15">
+            <div class="mt-40 md:mt-0">
+                <div class=" mx-3 mb-8 md:mb-0">
+
+                    <h2 class="text-5xl text-slate-800 font-bold mb-5">Tailored reports for diverse analytical
+                        needs</h2>
+                    <p class="text-gray-600 py-3 mb-4 text-[17px]">Creating captivating content that resonates
+                        with target audiences, while strategically aligning with brand objectives and values.
+                        Utilizing data-driven insights to optimize content performance and drive meaningful
+                        audience interactions..</p>
+                    <button
+                        class="px-8 py-3 m-2 cursor-pointer bg-blue-700 text-white rounded-full shadow-lg shadow-blue-200 hover:bg-black transition-colors text-sm md:text-base">
+                        View Details
+                    </button>
+                </div>
+
+            </div>
+
+            <div class=" relative inline-block">
+
+                <!-- Base image (size stays as-is) -->
+                <img src="webtech/imgi_29_feature-img-12-3.png" alt="" class="">
+
+                <!-- Overlay image (size fully controllable) -->
+                <img src="webtech/imgi_30_feature-img-12-4.png"
+                    class="absolute bottom-15 left-0 animate-[bounce_5s_ease-in-out_infinite]">
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Testimonial -->
+
+    <div class="relative h-auto md:h-screen mx-4 md:mt-60 rounded-lg overflow-hidden mt-15">
+        <!-- Background Image with Dim Effect -->
+        <div class="absolute inset-0">
+            <img src="webtech/imgi_51_testi_bg_15.jpg" class="w-full h-full object-cover brightness-20"
+                alt="Background" />
+        </div>
+
+        <!-- Text Content Over Image -->
+        <div class="relative z-10 flex flex-col md:flex-row items-start justify-between h-full px-4 mb-10">
+            <!-- Image Section -->
+            <div class="flex-shrink-0 items-center">
+                <img src="webtech/imgi_31_testi-img2.jpg" class="w-auto h-auto object-cover rounded-lg mt-20"
+                    alt="Customer Testimonial" />
+            </div>
+
+            <!-- Text Section -->
+            <div class="max-w-2xl mx-8 mt-15">
+                <p class="text-gray-100 text-lg sm:text-xl text-center">TESTIMONIAL</p>
+                <h1 class="text-gray-100 text-3xl sm:text-5xl font-bold my-10 text-center">Customer Feedback
+                </h1>
+                <p class="text-gray-100 text-lg sm:text-xl mb-2">
+                    If you have specific questions about gathering or analyzing customer feedback, or if you're
+                    looking for general information on its importance, feel free to ask. Additionally, if you
+                    have a sample of customer feedback you'd like assistance with, you can share it.
+                </p>
+                <div class="flex justify-between mt-20">
+                    <button
+                        class="hidden md:block w-12 h-12 flex items-center justify-center rounded-full bg-white border border-blue-600 shadow hover:bg-blue-50">
+                        <i class="fa fa-arrow-left text-blue-600 text-lg"></i>
+                    </button>
+                    <div class="flex justify-center gap-6 mx-auto">
+                        <img src="webtech/imgi_32_testi_1_2.png"
+                            class="w-13 object-contain h-13 rounded-full border-3 border-blue-600 bg-white p-2 hover:cursor-pointer">
+                        <img src="webtech/imgi_33_testi_1_3.png"
+                            class="w-13 object-contain h-13 rounded-full border-3 border-blue-600 bg-white p-2 hover:cursor-pointer">
+                        <img src="webtech/imgi_34_testi_1_4.png"
+                            class="w-13 object-contain h-13 rounded-full border-3 border-blue-600 bg-white p-2 hover:cursor-pointer">
+                    </div>
+                    <button
+                        class="hidden md:block w-12 h-12 flex items-center justify-center rounded-full bg-white border border-blue-600 shadow hover:bg-blue-50">
+                        <i class="fa fa-arrow-right text-blue-600 text-lg"></i>
+                    </button>
+                </div>
+                <p class="text-gray-100 text-2xl font-bold text-center pt-7">Cameron Williamson</p>
+                <p class="text-gray-300 text-xl sm:text-xl text-center">Desaster recovery</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Portfolio -->
+
+
+    <div class="bg-white flex flex-col justify-start mt-15 md:mt-20">
+        <div class="flex justify-center items-center flex-col">
+            <p class="text-blue-500 text-2xl text-center mb-5">Our Portfolio</p>
+            <p class="text-slate-800 text-4xl font-bold text-center">Discover Our Latest Projects</p>
+        </div>
+        <div class="justify-start md:float-left relative w-full md:w-auto h-auto group overflow-hidden rounded-lg">
+
+            <img src="webtech/imgi_35_project_9_1.jpg" alt="portfolio image"
+                class="md:w-[45%] md:h-[400px] w-full h-auto mr-5 object-cover rounded-lg mt-10 mx-4 hover:brightness-40">
+            <img src="webtech/imgi_36_project_9_2.jpg" alt="portfolio image"
+                class="md:w-[45%] md:h-[400px] w-full h-auto mr-5 object-cover rounded-lg mt-10 mx-4 hover:brightness-40">
+            <img src="webtech/imgi_37_project_9_3.jpg" alt="portfolio image"
+                class="md:w-[45%] md:h-[400px] w-full h-auto mr-5 object-cover rounded-lg mt-10 mx-4 hover:brightness-40">
+            <img src="webtech/imgi_38_project_9_4.jpg" alt="portfolio image"
+                class="md:w-[45%] md:h-[400px] w-full h-auto mr-5 object-cover rounded-lg mt-10 mx-4 hover:brightness-40">
+            <img src="webtech/imgi_39_project_9_5.jpg" alt="portfolio image"
+                class="md:w-[45%] md:h-[400px] w-full h-auto mr-5 object-cover rounded-lg mt-10 mx-4 hover:brightness-40">
+            <img src="webtech/imgi_40_project_9_6.jpg" alt="portfolio image"
+                class="md:w-[45%] md:h-[400px] w-full h-auto mr-5 object-cover rounded-lg mt-10 mx-4 hover:brightness-40">
+            <img src="webtech/imgi_41_faq_7_1.jpg" alt="portfolio image"
+                class="md:w-[45%] md:h-[400px] w-full h-auto mr-5 object-cover rounded-lg mt-10 mx-4 hover:brightness-40">
+        </div>
+
+    </div>
+
+    <!-- Why Choose Us Page-->
+
+
+    <div class="grid md:grid-flow-col lg:grid-flow-col grid-flow-row overflow-hidden md:gap-15 mx-4 mt-20 md:mt-30">
+        <div class="flex md:justify-start flex-col gap-8 mx-3">
+            <p class="text-[17px] font-bold text-blue-500 ">WHY CHOOSE WEBTECK</p>
+            <h3 class="text-4xl font-bold text-slate-800 ">Your Success is Our Priority Why<br> Partner with Webteck?
+            </h3>
+            <div class="flex justify-center flex-col">
+                <div
+                    class="flex justify-between py-4 px-3 bg-white shadow-lg shadow-gray-200 rounded-lg my-3 border-2 border-gray-300 w-[430px] md:w-full">
+                    <h2 class="md:text-[17px] text-[15px] font-bold text-slate-800">Why should i choose Webteck for my
+                        website project?
+                    </h2>
+                    <button class="pl-5 hover:cursor-pointer">
+                        <i class=" fa fa-plus" aria-hidden="true"></i>
+                    </button>
+
+                </div>
+                <div
+                    class="flex justify-between py-4 px-3 bg-white shadow-lg shadow-gray-200 rounded-lg my-3 border-2 border-gray-300 w-[430px] md:w-full">
+                    <h2 class="md:text-[17px] text-[15px] font-bold text-slate-800">Can you build an E-commerce website
+                        for my
+                        business?
+                    </h2>
+                    <button class="pl-5 hover:cursor-pointer">
+                        <i class=" fa fa-plus" aria-hidden="true"></i>
+                    </button>
+
+                </div>
+                <div
+                    class="flex justify-between py-4 px-3 bg-white shadow-lg shadow-gray-200 rounded-lg my-3 border-2 border-gray-300 w-[430px] md:w-full">
+                    <h2 class="md:text-[17px] text-[15px] font-bold text-slate-800">Do i need to know how to code to
+                        manage my website?
+                    </h2>
+                    <button class="pl-5 hover:cursor-pointer">
+                        <i class=" fa fa-plus" aria-hidden="true"></i>
+                    </button>
+
+                </div>
+                <div
+                    class="flex justify-between py-4 px-3 bg-white shadow-lg shadow-gray-200 rounded-lg my-3 border-2 border-gray-300 w-[430px] md:w-full">
+                    <h2 class="md:text-[17px] text-[15px] font-bold text-slate-800">Do you offer website maintenance
+                        services??
+                    </h2>
+                    <button class="pl-5 hover:cursor-pointer">
+                        <i class=" fa fa-plus" aria-hidden="true"></i>
+                    </button>
+
+                </div>
+            </div>
+        </div>
+
+
+        <div class="relative w-auto mb-20">
+            <div
+                class="mt-20 md:mt-60 w-[420px] md:w-[550px] h-[50vh] border-2 border-blue-600 bg-white rounded-4xl mx-4 border-b-0">
+                <img src="webtech/imgi_41_faq_7_1.jpg"
+                    class="transform translate-x-[-15px] md:translate-x-[100px] absolute translate-y-[-20px] md:translate-y-[-190px] md:w-[450px] w-full md:h-[450px] h-[370px]  rounded-4xl">
+                <img src="webtech/imgi_42_faq_7_2.jpg"
+                    class="transform translate-x-[100px] md:translate-x-[10px] translate-y-[175px] md:translate-y-[150px] w-58 h-auto animate-[bounce_5s_ease-in-out_infinite]">
+
+            </div>
+        </div>
+    </div>
+
+    <!-- News and Blog -->
+
+
+    <div class="h-[120vh] flex justify-center items-center flex-col relative rounded-lg overflow-hidden">
+        <img src="webtech/imgi_52_blog_bg_11.jpg" alt="contact us" class="w-full h-full brightness-100">
+        <div class="absolute inset-0 flex flex-col p-10">
+            <p class="text-blue-500 text-[17px] font-bold mt-20 mb-4 text-center">GET NEWS & BLOG</p>
+            <h2 class="text-slate-800 text-4xl font-bold mb-6 text-center">Latest News And Updates</h2>
+            <div class="grid grid-flow-col md:flex md:justify-center auto-cols-[320px] md:gap-12 gap-10 my-10 
+            overflow-x-scroll overflow-y-hidden md:overflow-hidden snap-x snap-mandatory scroll-smooth pb-4">
+
+                <!-- CARD -->
+                <div class="bg-gray-50 rounded-lg shadow-lg shadow-gray-200 p-4 snap-start">
+                    <img src="webtech/imgi_43_blog_7_1.jpg" alt="blog image"
+                        class="w-full h-48 object-cover rounded-lg">
+
+                    <div class="flex justify-between mt-4">
+                        <span class="text-blue-500 text-[15px] font-semibold">
+                            <i class="fa fa-calendar"></i> 10,2025
+                        </span>
+                        <span class="text-blue-500 text-[15px] font-semibold">
+                            <i class="fa fa-user"></i> By Amin
+                        </span>
+                    </div>
+
+                    <h3 class="text-slate-800 md:text-lg text-xl font-bold md:my-4 hover:text-blue-500">
+                        5-Must Have Features for a High-Converting E-commerce
+                    </h3>
+
+                    <a href="#" class="text-blue-500 underline">
+                        Read Details <i class="fa fa-chevron-right"></i><i class="fa fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <!-- CARD -->
+                <div class="bg-gray-50 rounded-lg shadow-lg shadow-gray-200 p-4 snap-start">
+                    <img src="webtech/imgi_44_blog_7_2.jpg" alt="blog image"
+                        class="w-full h-48 object-cover rounded-lg">
+
+                    <div class="flex justify-between mt-4">
+                        <span class="text-blue-500 text-[15px] font-semibold">
+                            <i class="fa fa-calendar"></i> 19,2025
+                        </span>
+                        <span class="text-blue-500 text-[15px] font-semibold">
+                            <i class="fa fa-user"></i> By Amin
+                        </span>
+                    </div>
+
+                    <h3 class="text-slate-800 md:text-lg text-xl font-bold md:my-4 hover:text-blue-500">
+                        Website Speed Optimization: The Ultimate Guide to Blazing
+                    </h3>
+
+                    <a href="#" class="text-blue-500 underline">
+                        Read Details <i class="fa fa-chevron-right"></i><i class="fa fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <!-- CARD -->
+                <div class="bg-gray-50 rounded-lg shadow-lg shadow-gray-200 p-4 snap-start">
+                    <img src="webtech/imgi_45_blog_7_3.jpg" alt="blog image"
+                        class="w-full h-48 object-cover rounded-lg">
+
+                    <div class="flex justify-between mt-4">
+                        <span class="text-blue-500 text-[15px] font-semibold">
+                            <i class="fa fa-calendar"></i> 20,2025
+                        </span>
+                        <span class="text-blue-500 text-[15px] font-semibold">
+                            <i class="fa fa-user"></i> By Amin
+                        </span>
+                    </div>
+
+                    <h3 class="text-slate-800 md:text-lg text-[15] font-bold md:my-4 hover:text-blue-500">
+                        Content Marketing Mistakes to Avoid: Keeping Your Website
+                    </h3>
+
+                    <a href="#" class="text-blue-500 underline">
+                        Read Details <i class="fa fa-chevron-right"></i><i class="fa fa-chevron-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- form section -->
+
+
+    <div class="h-auto md:h-[120vh] bg-gray-200  mt-0 rounded-lg flex justify-start md:mb-5 pb-4">
+        <div class="ml-6">
+            <p class="pt-20 px-5 text-blue-700 font-bold flex flex-row "> <img src="webtech/imgi_46_title_shape_2.svg"
+                    class="w-7 h-7 mr-2"> CONTACT WITH US!</p>
+            <h2 class="text-4xl text-slate-900 font-semibold mt-7">Have Any Questions?</h2>
+            <p class="text-[17px] text-gray-500 py-5">Enthusiastically disintermediate one-to-one leadership via
+                business
+                e-commerce. Dramatically<br>
+                reintermediate compelling process improvements rather than empowered relationships.</p>
+
+            <form action="" method="post">
+                <div class="mt-5 grid grid-col-1 md:grid-cols-2 justify-start gap-5 md:gap-10">
+                    <div class="rounded-lg bg-white w-[400px]">
+                        <input type="text" placeholder="Your Name" class="p-3 outline-none bg-white w-[360px]">
+                        <i class="fa fa-user mr-4 text-blue-500" aria-hidden="true"></i>
+                    </div>
+                    <div class="rounded-lg bg-white w-[400px]">
+                        <input type="email" placeholder="Email Address" class="p-3 outline-none bg-white w-[360px]">
+                        <i class="fa fa-envelope mr-4 text-blue-500" aria-hidden="true"></i>
+                    </div>
+                </div>
+                <div class="mt-5 grid grid-col-1 md:grid-cols-2 justify-start gap-5 md:gap-10">
+                    <div class="rounded-lg bg-white w-[400px]">
+                        <select class="appearance-none w-[360px] p-3 outline-none">
+                            <option value="" disabled selected hidden>Select Subject</option>
+                            <option value="Web-Design">Web-Design</option>
+                            <option value="Brand Marketting">Brand Marketting</option>
+                            <option value="UI/UX Design">UI/UX Design</option>
+                            <option value="Digital Marketting">Digital Marketting</option>
+                        </select>
+                        <i class="fa fa-chevron-down mr-4 text-blue-500" aria-hidden="true"></i>
+                    </div>
+                    <div class="rounded-lg bg-white w-auto md:w-[400px]">
+                        <input type="text" placeholder="Phone Number"
+                            class="p-3 outline-none bg-white w-90 md:w-[360px]">
+                        <i class="fa fa-phone mr-4 text-blue-500" aria-hidden="true"></i>
+                    </div>
+                </div>
+                <div class="relative">
+                    <textarea cols="70" rows="8" class="bg-white mt-5 p-5 outline-none w-[400px] md:w-[850px]"
+                        placeholder="Your Message"></textarea>
+                    <i class="fa fa-comment mr-4 text-blue-500 absolute top-12 left-88 md:left-200"
+                        aria-hidden="true"></i>
+                </div>
+                <button class="bg-blue-500 text-white p-5 rounded-lg mt-5 hover:bg-black hover:cursor-pointer">
+                    SEND MESSAGE <i class="fa fa-arrow-right text-white"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- footer section -->
+
+    <footer class="h-auto md:h-[100vh] bg-black bg-opacity-80 pt-10 text-white text-opacity-70 rounded-lg">
+
+        <!-- TOP -->
+        <div class="flex flex-row justify-between md:mx-10 mt-10">
+
+            <div class="mt-5 mx-10 md:mx-0 md:mt-20 text-center md:text-left">
+                <h2 class="text-white text-3xl md:text-4xl font-bold">Subscribe for daily update</h2>
+            </div>
+
+            <!-- md and lg device view -->
+            <div class="hidden md:block
+            bg-white py-4 rounded-full relative
+            w-full md:w-[500px] 
+            h-auto md:h-16
+            mt-5 md:mt-20 md:mr-20
+            px-5 flex flex-col md:flex-row items-center gap-3
+        ">
+
+                <i class="fa fa-envelope text-blue-500 absolute left-6 top-7"></i>
+
+                <input type="text" placeholder="Enter your email address"
+                    class="w-full md:w-80 py-2 px-4 rounded-full outline-none text-gray-700 pl-8">
+
+                <button
+                    class="bg-blue-600 text-white w-full md:w-auto px-6 py-5 rounded-full hover:bg-black transition-colors absolute transform translate-x-[90px] top-0">
+                    Subscribe Now
+                </button>
+            </div>
+        </div>
+
+        <!-- sm device view -->
+        <div class="grid grid-col-1 gap-5 md:hidden mt-10">
+            <div class="bg-white px-1 py-2 rounded-full mx-20 relative">
+
+                <i class="fa fa-envelope text-blue-500 absolute left-5 top-5"></i>
+
+                <input type="text" placeholder="Enter your email address"
+                    class="w-full py-2 pl-10 rounded-full outline-none text-gray-700">
+
+            </div>
+            <div class="mx-20">
+                <button
+                    class="bg-blue-600 text-white w-full md:w-auto px-4 py-2 rounded-full hover:bg-black transition-colors">
+                    Subscribe Now
+                </button>
+            </div>
+        </div>
+
+        <hr class="h-2 text-gray-500 my-10 mx-3">
+
+        <!-- MAIN CONTENT -->
+        <div class="flex flex-col md:flex-row justify-between mx-3">
+
+            <div class="md:mt-5 mt-10 text-center md:text-left">
+                <h2 class="text-2xl md:text-3xl font-bold mb-2 inline-block relative">
+                    About Company
+                    <span class="block h-[2px] bg-blue-500 mt-1 w-[80px] mx-auto md:mx-0"></span>
+                </h2>
+
+                <p class="text-[16px] md:text-[17px] text-gray-500 mt-5">
+                    Centric aplications productize before <br>
+                    front end vortals visualize front end is <br>
+                    results and value added
+                </p>
+
+                <div class="flex justify-center md:justify-start gap-3 my-5">
+                    <a href="#"
+                        class="bg-gray-200 text-black py-2 px-3 rounded-full hover:bg-blue-600 hover:text-white"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="#"
+                        class="bg-gray-200 text-black py-2 px-3 rounded-full hover:bg-sky-400 hover:text-white"><i
+                            class="fab fa-twitter"></i></a>
+                    <a href="#"
+                        class="bg-gray-200 text-black py-2 px-3 rounded-full hover:bg-blue-700 hover:text-white"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="#"
+                        class="bg-gray-200 text-black py-2 px-3 rounded-full hover:bg-red-600 hover:text-white"><i
+                            class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div
+                class="flex flex-col md:flex-row justify-center gap-10 md:gap-30 mr-0 md:mr-5 mt-10 md:mt-5 text-center md:text-left">
+
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-bold mb-2 inline-block relative">
+                        Address
+                        <span class="block h-[2px] bg-blue-500 mt-1 w-[80px] mx-auto md:mx-0"></span>
+                    </h2>
+                    <ul class="text-gray-600 text-[16px] md:text-[18px] space-y-3 mt-5">
+                        <li>+91 590088 55</li>
+                        <li class="hover:text-blue-500">webteck@gmail.com</li>
+                        <li>Diamond str, Floor No 05</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-bold mb-2 inline-block relative">
+                        Company
+                        <span class="block h-[2px] bg-blue-500 mt-1 w-[80px] mx-auto md:mx-0"></span>
+                    </h2>
+
+                    <ul class="text-gray-600 text-[16px] md:text-[18px] space-y-3 mt-5 justify-start">
+                        <li class="hover:text-blue-500 "><i class="fa fa-chevron-right text-xs mx-2"></i>What we Offer
+                        </li>
+                        <li class="hover:text-blue-500"><i class="fa fa-chevron-right text-xs mx-2"></i>Our Story</li>
+                        <li class="hover:text-blue-500"><i class="fa fa-chevron-right text-xs mx-2"></i>Latest Post</li>
+                        <li class="hover:text-blue-500"><i class="fa fa-chevron-right text-xs mx-2"></i>Help Center</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h2 class="text-2xl md:text-3xl font-bold mb-2 inline-block relative">
+                        Get the app
+                        <span class="block h-[2px] bg-blue-500 mt-1 w-[80px] mx-auto md:mx-0"></span>
+                    </h2>
+
+                    <ul class="space-y-3 mt-5 flex flex-col items-center md:items-start">
+                        <li class="bg-slate-900 py-2 px-3 rounded-full">
+                            <img src="webtech/imgi_17_play-store-btn.png">
+                        </li>
+                        <li class="bg-slate-900 py-2 px-3 rounded-full">
+                            <img src="webtech/imgi_18_apple-btn.png">
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <hr class="h-2 text-gray-500 mt-10 mx-3">
+
+        <!-- BOTTOM -->
+        <div class="flex flex-col md:flex-row justify-between mx-3 pt-1 text-center md:text-left gap-5">
+
+            <p>Copyright © 2025
+                <a href="#" class="text-blue-500">Themeholy</a>. All Rights Reserved.
+            </p>
+
+            <ul class="flex justify-center md:justify-end gap-5 md:gap-8">
+                <li><a href="" class="hover:text-blue-500">Service</a></li>
+                <li><a href="" class="hover:text-blue-500">About</a></li>
+                <li><a href="" class="hover:text-blue-500">Articles</a></li>
+                <li><a href="" class="hover:text-blue-500">Contact</a></li>
+            </ul>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
